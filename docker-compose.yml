@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+   web:
+    image: root938/books-management-react-app:latest
+    ports:
+     - "3000:3000"
+     - "7000:7000"
+    container_name: react-app
